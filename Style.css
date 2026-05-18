@@ -1,0 +1,129 @@
+* {
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #f3f4f6;
+    direction: rtl;
+}
+
+.container {
+    max-width: 700px;
+    margin: 30px auto;
+    background: #ffffff;
+    padding: 20px 20px 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+}
+
+h1, h2, h3 {
+    text-align: center;
+    margin-top: 0;
+    color: #111827;
+}
+
+.search-box {
+    margin-top: 15px;
+}
+
+.search-box label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #374151;
+}
+
+.input-row {
+    display: flex;
+    gap: 10px;
+}
+
+.input-row input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #d1d5db;
+    font-size: 16px;
+}
+
+.input-row button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    background: #2563eb;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.input-row button:hover {
+    background: #1d4ed8;
+}
+
+.message {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #b91c1c;
+}
+
+.result-section {
+    margin-top: 25px;
+}
+
+.result-section .label {
+    font-weight: 600;
+}
+
+.table-wrapper {
+    margin-top: 15px;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 300px;
+}
+
+thead {
+    background: #e5e7eb;
+}
+
+th, td {
+    padding: 8px 10px;
+    border: 1px solid #d1d5db;
+    text-align: center;
+    font-size: 14px;
+}
+
+tr.success-row {
+    background: #dcfce7; /* أخضر فاتح */
+}
+
+tr.fail-row {
+    background: #fee2e2; /* أحمر فاتح */
+}
+
+.hidden {
+    display: none;
+}
+
+/* تجاوب مع الجوال */
+@media (max-width: 600px) {
+    .container {
+        margin: 10px;
+        padding: 15px;
+    }
+
+    .input-row {
+        flex-direction: column;
+    }
+
+    .input-row button {
+        width: 100%;
+    }
+}

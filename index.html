@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>نتائج الطلاب بالرقم الامتحاني</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- ملف التنسيقات -->
+    <link rel="stylesheet" href="style.css">
+    <!-- مكتبة SheetJS (نسخة المتصفح) -->
+    <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>نظام عرض نتائج الطلاب</h1>
+
+        <div class="search-box">
+            <label for="examNumber">الرقم الامتحاني:</label>
+            <div class="input-row">
+                <input type="text" id="examNumber" placeholder="أدخل الرقم الامتحاني">
+                <button id="searchBtn">عرض النتيجة</button>
+            </div>
+            <p id="message" class="message"></p>
+        </div>
+
+        <div id="resultSection" class="result-section hidden">
+            <h2>بيانات الطالب</h2>
+            <p><span class="label">الاسم:</span> <span id="studentName"></span></p>
+
+            <h3>النتائج التفصيلية</h3>
+            <div class="table-wrapper">
+                <table id="resultsTable">
+                    <thead>
+                        <tr>
+                            <th>المادة</th>
+                            <th>العلامة</th>
+                            <th>النتيجة</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- يتم ملؤه ديناميكياً -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- كود جافاسكربت -->
+    <script src="script.js"></script>
+</body>
+</html>
